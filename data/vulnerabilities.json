@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-11-30T07:39:41.512534+00:00",
+  "last_updated": "2026-12-01T01:39:02.230756+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,24 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2026-125160",
+            "vendor": "TYPO3",
+            "product": "TYPO3 CMS",
+            "name": "TYPO3 CMS Information Disclosure Vulnerability",
+            "date_added": "2026-11-30",
+            "due_date": "2026-12-14",
+            "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations."
+          },
+          {
+            "cve_id": "CVE-2026-61500",
+            "vendor": "Rejetto",
+            "product": "HTTP File Server (HFS)",
+            "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+            "date_added": "2026-11-30",
+            "due_date": "2026-12-03",
+            "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature."
+          },
           {
             "cve_id": "CVE-2026-120705",
             "vendor": "OSGeo",
@@ -4490,28 +4508,10 @@
             "date_added": "2025-03-27",
             "due_date": "2025-04-17",
             "description": "Google Chromium Mojo on Windows contains a sandbox escape vulnerability caused by a logic error, which results from an incorrect handle being provided in unspecified circumstances. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera."
-          },
-          {
-            "cve_id": "CVE-2019-9875",
-            "vendor": "Sitecore",
-            "product": "CMS and Experience Platform (XP)",
-            "name": "Sitecore CMS and Experience Platform (XP) Deserialization Vulnerability",
-            "date_added": "2025-03-26",
-            "due_date": "2025-04-16",
-            "description": "Sitecore CMS and Experience Platform (XP) contain a deserialization vulnerability in the Sitecore.Security.AntiCSRF module that allows an authenticated attacker to execute arbitrary code by sending a serialized .NET object in the HTTP POST parameter __CSRFTOKEN."
-          },
-          {
-            "cve_id": "CVE-2019-9874",
-            "vendor": "Sitecore",
-            "product": "CMS and Experience Platform (XP)",
-            "name": "Sitecore CMS and Experience Platform (XP) Deserialization Vulnerability",
-            "date_added": "2025-03-26",
-            "due_date": "2025-04-16",
-            "description": "Sitecore CMS and Experience Platform (XP) contain a deserialization vulnerability in the Sitecore.Security.AntiCSRF module that allows an unauthenticated attacker to execute arbitrary code by sending a serialized .NET object in the HTTP POST parameter __CSRFTOKEN."
           }
         ],
-        "total_count": 1808,
-        "last_fetch": "2026-11-30T07:39:41.678674+00:00"
+        "total_count": 1810,
+        "last_fetch": "2026-12-01T01:39:02.578909+00:00"
       }
     }
   ]
