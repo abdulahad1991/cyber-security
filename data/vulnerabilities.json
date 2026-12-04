@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-03T06:49:59.648536+00:00",
+  "last_updated": "2026-12-04T07:41:10.978973+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,15 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2026-87887",
+            "vendor": "Acronis",
+            "product": "Acronis Backup",
+            "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+            "date_added": "2026-12-03",
+            "due_date": "2026-12-17",
+            "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure."
+          },
           {
             "cve_id": "CVE-2026-125160",
             "vendor": "TYPO3",
@@ -4499,19 +4508,10 @@
             "date_added": "2025-03-31",
             "due_date": "2025-04-21",
             "description": "Cisco Smart Licensing Utility contains a static credential vulnerability that allows an unauthenticated, remote attacker to log in to an affected system and gain administrative credentials."
-          },
-          {
-            "cve_id": "CVE-2025-2783",
-            "vendor": "Google",
-            "product": "Chromium Mojo",
-            "name": "Google Chromium Mojo Sandbox Escape Vulnerability",
-            "date_added": "2025-03-27",
-            "due_date": "2025-04-17",
-            "description": "Google Chromium Mojo on Windows contains a sandbox escape vulnerability caused by a logic error, which results from an incorrect handle being provided in unspecified circumstances. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera."
           }
         ],
-        "total_count": 1810,
-        "last_fetch": "2026-12-03T06:49:59.771384+00:00"
+        "total_count": 1811,
+        "last_fetch": "2026-12-04T07:41:11.094726+00:00"
       }
     }
   ]
