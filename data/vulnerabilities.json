@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-04T07:41:10.978973+00:00",
+  "last_updated": "2026-12-04T20:37:00.996061+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,33 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2026-139934",
+            "vendor": "Microsoft",
+            "product": "Azure API Management (APIM)",
+            "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+            "date_added": "2026-12-04",
+            "due_date": "2026-12-07",
+            "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations."
+          },
+          {
+            "cve_id": "CVE-2026-80325",
+            "vendor": "Ping Identity",
+            "product": "PingIDM",
+            "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+            "date_added": "2026-12-04",
+            "due_date": "2026-12-07",
+            "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application."
+          },
+          {
+            "cve_id": "CVE-2026-80326",
+            "vendor": "Ping Identity",
+            "product": "PingIDM",
+            "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+            "date_added": "2026-12-04",
+            "due_date": "2026-12-07",
+            "description": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application."
+          },
           {
             "cve_id": "CVE-2026-87887",
             "vendor": "Acronis",
@@ -4481,37 +4508,10 @@
             "date_added": "2025-04-07",
             "due_date": "2025-04-28",
             "description": "CrushFTP contains an authentication bypass vulnerability in the HTTP authorization header that allows a remote unauthenticated attacker to authenticate to any known or guessable user account (e.g., crushadmin), potentially leading to a full compromise."
-          },
-          {
-            "cve_id": "CVE-2025-22457",
-            "vendor": "Ivanti",
-            "product": "Connect Secure, Policy Secure, and ZTA Gateways",
-            "name": "Ivanti Connect Secure, Policy Secure, and ZTA Gateways Stack-Based Buffer Overflow Vulnerability",
-            "date_added": "2025-04-04",
-            "due_date": "2025-04-11",
-            "description": "Ivanti Connect Secure, Policy Secure, and ZTA Gateways contains a stack-based buffer overflow vulnerability that allows a remote unauthenticated attacker to achieve remote code execution."
-          },
-          {
-            "cve_id": "CVE-2025-24813",
-            "vendor": "Apache",
-            "product": "Tomcat",
-            "name": "Apache Tomcat Path Equivalence Vulnerability",
-            "date_added": "2025-04-01",
-            "due_date": "2025-04-22",
-            "description": "Apache Tomcat contains a path equivalence vulnerability that allows a remote attacker to execute code, disclose information, or inject malicious content via a partial PUT request. This vulnerability can be chained with CVE‑2026‑34486."
-          },
-          {
-            "cve_id": "CVE-2024-20439",
-            "vendor": "Cisco",
-            "product": "Smart Licensing Utility",
-            "name": "Cisco Smart Licensing Utility Static Credential Vulnerability",
-            "date_added": "2025-03-31",
-            "due_date": "2025-04-21",
-            "description": "Cisco Smart Licensing Utility contains a static credential vulnerability that allows an unauthenticated, remote attacker to log in to an affected system and gain administrative credentials."
           }
         ],
-        "total_count": 1811,
-        "last_fetch": "2026-12-04T07:41:11.094726+00:00"
+        "total_count": 1814,
+        "last_fetch": "2026-12-04T20:37:01.255944+00:00"
       }
     }
   ]
