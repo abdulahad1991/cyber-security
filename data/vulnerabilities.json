@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-07T07:34:29.219278+00:00",
+  "last_updated": "2026-12-08T01:43:57.721937+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,15 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2026-145693",
+            "vendor": "Microsoft",
+            "product": "Exchange Server",
+            "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+            "date_added": "2026-12-07",
+            "due_date": "2026-12-10",
+            "description": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user."
+          },
           {
             "cve_id": "CVE-2026-139934",
             "vendor": "Microsoft",
@@ -4499,19 +4508,10 @@
             "date_added": "2025-04-08",
             "due_date": "2025-04-29",
             "description": "Gladinet CentreStack and Triofox contains a use of hard-coded cryptographic key vulnerability in the way that the application manages keys used for ViewState integrity verification. Successful exploitation allows an attacker to forge ViewState payloads for server-side deserialization, allowing for remote code execution."
-          },
-          {
-            "cve_id": "CVE-2025-31161",
-            "vendor": "CrushFTP",
-            "product": "CrushFTP",
-            "name": "CrushFTP Authentication Bypass Vulnerability",
-            "date_added": "2025-04-07",
-            "due_date": "2025-04-28",
-            "description": "CrushFTP contains an authentication bypass vulnerability in the HTTP authorization header that allows a remote unauthenticated attacker to authenticate to any known or guessable user account (e.g., crushadmin), potentially leading to a full compromise."
           }
         ],
-        "total_count": 1814,
-        "last_fetch": "2026-12-07T07:34:29.381515+00:00"
+        "total_count": 1815,
+        "last_fetch": "2026-12-08T01:43:57.878619+00:00"
       }
     }
   ]
