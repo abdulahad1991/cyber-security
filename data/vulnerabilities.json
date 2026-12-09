@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-09T03:37:46.383521+00:00",
+  "last_updated": "2026-12-09T20:27:15.350181+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,60 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2026-23871",
+            "vendor": "Meta Platforms",
+            "product": "WhatsApp",
+            "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-23",
+            "description": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread."
+          },
+          {
+            "cve_id": "CVE-2026-52910",
+            "vendor": "Linux",
+            "product": "Kernel",
+            "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-12",
+            "description": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution."
+          },
+          {
+            "cve_id": "CVE-2026-142748",
+            "vendor": "Microsoft",
+            "product": ".NET Framework",
+            "name": "Microsoft .NET Framework Code Injection Vulnerability",
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-12",
+            "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application."
+          },
+          {
+            "cve_id": "CVE-2026-145717",
+            "vendor": "F5",
+            "product": "BIG-IP APM",
+            "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-12",
+            "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code."
+          },
+          {
+            "cve_id": "CVE-2026-144435",
+            "vendor": "F5",
+            "product": "AI Guardrails and Red Team",
+            "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-23",
+            "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network."
+          },
+          {
+            "cve_id": "CVE-2026-131530",
+            "vendor": "Cisco",
+            "product": "Secure Email Gateway",
+            "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-12",
+            "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system."
+          },
           {
             "cve_id": "CVE-2026-145693",
             "vendor": "Microsoft",
@@ -4454,64 +4508,10 @@
             "date_added": "2025-04-17",
             "due_date": "2025-05-08",
             "description": "Apple iOS, iPadOS, macOS, and other Apple products contain an arbitrary read and write vulnerability that allows an attacker to bypass Pointer Authentication."
-          },
-          {
-            "cve_id": "CVE-2025-31200",
-            "vendor": "Apple",
-            "product": "Multiple Products",
-            "name": "Apple Multiple Products Memory Corruption Vulnerability",
-            "date_added": "2025-04-17",
-            "due_date": "2025-05-08",
-            "description": "Apple iOS, iPadOS, macOS, and other Apple products contain a memory corruption vulnerability that allows for code execution when processing an audio stream in a maliciously crafted media file."
-          },
-          {
-            "cve_id": "CVE-2021-20035",
-            "vendor": "SonicWall",
-            "product": "SMA100 Appliances",
-            "name": "SonicWall SMA100 Appliances OS Command Injection Vulnerability",
-            "date_added": "2025-04-16",
-            "due_date": "2025-05-07",
-            "description": "SonicWall SMA100 appliances contain an OS command injection vulnerability in the management interface that allows a remote authenticated attacker to inject arbitrary commands as a 'nobody' user, which could potentially lead to code execution."
-          },
-          {
-            "cve_id": "CVE-2024-53150",
-            "vendor": "Linux",
-            "product": "Kernel",
-            "name": "Linux Kernel Out-of-Bounds Read Vulnerability",
-            "date_added": "2025-04-09",
-            "due_date": "2025-04-30",
-            "description": "Linux Kernel contains an out-of-bounds read vulnerability in the USB-audio driver that allows a local, privileged attacker to obtain potentially sensitive information."
-          },
-          {
-            "cve_id": "CVE-2024-53197",
-            "vendor": "Linux",
-            "product": "Kernel",
-            "name": "Linux Kernel Out-of-Bounds Access Vulnerability",
-            "date_added": "2025-04-09",
-            "due_date": "2025-04-30",
-            "description": "Linux Kernel contains an out-of-bounds access vulnerability in the USB-audio driver that allows an attacker with physical access to the system to use a malicious USB device to potentially manipulate system memory, escalate privileges, or execute arbitrary code."
-          },
-          {
-            "cve_id": "CVE-2025-29824",
-            "vendor": "Microsoft",
-            "product": "Windows",
-            "name": "Microsoft Windows Common Log File System (CLFS) Driver Use-After-Free Vulnerability",
-            "date_added": "2025-04-08",
-            "due_date": "2025-04-29",
-            "description": "Microsoft Windows Common Log File System (CLFS) Driver contains a use-after-free vulnerability that allows an authorized attacker to elevate privileges locally."
-          },
-          {
-            "cve_id": "CVE-2025-30406",
-            "vendor": "Gladinet",
-            "product": "CentreStack",
-            "name": "Gladinet CentreStack and Triofox Use of Hard-coded Cryptographic Key Vulnerability",
-            "date_added": "2025-04-08",
-            "due_date": "2025-04-29",
-            "description": "Gladinet CentreStack and Triofox contains a use of hard-coded cryptographic key vulnerability in the way that the application manages keys used for ViewState integrity verification. Successful exploitation allows an attacker to forge ViewState payloads for server-side deserialization, allowing for remote code execution."
           }
         ],
-        "total_count": 1815,
-        "last_fetch": "2026-12-09T03:37:46.518555+00:00"
+        "total_count": 1821,
+        "last_fetch": "2026-12-09T20:27:15.620106+00:00"
       }
     }
   ]
