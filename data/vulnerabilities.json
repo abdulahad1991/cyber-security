@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-10T14:02:28.089169+00:00",
+  "last_updated": "2026-12-11T09:03:52.558911+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,42 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2026-136858",
+            "vendor": "JetBrains",
+            "product": "TeamCity",
+            "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+            "date_added": "2026-12-10",
+            "due_date": "2026-12-13",
+            "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts."
+          },
+          {
+            "cve_id": "CVE-2026-147577",
+            "vendor": "Fortinet",
+            "product": "FortiAnalyzer and FortiManager",
+            "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+            "date_added": "2026-12-10",
+            "due_date": "2026-12-13",
+            "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests."
+          },
+          {
+            "cve_id": "CVE-2026-0342",
+            "vendor": "Palo Alto Networks",
+            "product": "PAN-OS",
+            "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+            "date_added": "2026-12-10",
+            "due_date": "2026-12-24",
+            "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services."
+          },
+          {
+            "cve_id": "CVE-2026-105519",
+            "vendor": "Microsoft",
+            "product": "Windows",
+            "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+            "date_added": "2026-12-10",
+            "due_date": "2026-12-13",
+            "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint."
+          },
           {
             "cve_id": "CVE-2026-23871",
             "vendor": "Meta Platforms",
@@ -4472,46 +4508,10 @@
             "date_added": "2025-04-28",
             "due_date": "2025-05-19",
             "description": "Broadcom Brocade Fabric OS contains a code injection vulnerability that allows a local user with administrative privileges to execute arbitrary code with full root privileges."
-          },
-          {
-            "cve_id": "CVE-2025-42599",
-            "vendor": "Qualitia",
-            "product": "Active! Mail",
-            "name": "Qualitia Active! Mail Stack-Based Buffer Overflow Vulnerability",
-            "date_added": "2025-04-28",
-            "due_date": "2025-05-19",
-            "description": "Qualitia Active! Mail contains a stack-based buffer overflow vulnerability that allows a remote, unauthenticated attacker to execute arbitrary or trigger a denial-of-service via a specially crafted request."
-          },
-          {
-            "cve_id": "CVE-2025-3928",
-            "vendor": "Commvault",
-            "product": "Web Server",
-            "name": "Commvault Web Server Unspecified Vulnerability",
-            "date_added": "2025-04-28",
-            "due_date": "2025-05-19",
-            "description": "Commvault Web Server contains an unspecified vulnerability that allows a remote, authenticated attacker to create and execute webshells."
-          },
-          {
-            "cve_id": "CVE-2025-24054",
-            "vendor": "Microsoft",
-            "product": "Windows",
-            "name": "Microsoft Windows NTLM Hash Disclosure Spoofing Vulnerability",
-            "date_added": "2025-04-17",
-            "due_date": "2025-05-08",
-            "description": "Microsoft Windows NTLM contains an external control of file name or path vulnerability that allows an unauthorized attacker to perform spoofing over a network."
-          },
-          {
-            "cve_id": "CVE-2025-31201",
-            "vendor": "Apple",
-            "product": "Multiple Products",
-            "name": "Apple Multiple Products Arbitrary Read and Write Vulnerability",
-            "date_added": "2025-04-17",
-            "due_date": "2025-05-08",
-            "description": "Apple iOS, iPadOS, macOS, and other Apple products contain an arbitrary read and write vulnerability that allows an attacker to bypass Pointer Authentication."
           }
         ],
-        "total_count": 1821,
-        "last_fetch": "2026-12-10T14:02:28.230086+00:00"
+        "total_count": 1825,
+        "last_fetch": "2026-12-11T09:03:52.678157+00:00"
       }
     }
   ]
