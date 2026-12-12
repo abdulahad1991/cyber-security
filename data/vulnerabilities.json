@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-11T09:03:52.558911+00:00",
+  "last_updated": "2026-12-12T05:39:26.956338+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,15 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2026-140097",
+            "vendor": "Vite",
+            "product": "Vite",
+            "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+            "date_added": "2026-12-11",
+            "due_date": "2026-12-14",
+            "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution."
+          },
           {
             "cve_id": "CVE-2026-136858",
             "vendor": "JetBrains",
@@ -4499,19 +4508,10 @@
             "date_added": "2025-04-29",
             "due_date": "2025-05-20",
             "description": "SAP NetWeaver Visual Composer Metadata Uploader contains an unrestricted file upload vulnerability that allows an unauthenticated agent to upload potentially malicious executable binaries."
-          },
-          {
-            "cve_id": "CVE-2025-1976",
-            "vendor": "Broadcom",
-            "product": "Brocade Fabric OS",
-            "name": "Broadcom Brocade Fabric OS Code Injection Vulnerability",
-            "date_added": "2025-04-28",
-            "due_date": "2025-05-19",
-            "description": "Broadcom Brocade Fabric OS contains a code injection vulnerability that allows a local user with administrative privileges to execute arbitrary code with full root privileges."
           }
         ],
-        "total_count": 1825,
-        "last_fetch": "2026-12-11T09:03:52.678157+00:00"
+        "total_count": 1826,
+        "last_fetch": "2026-12-12T05:39:27.035155+00:00"
       }
     }
   ]
