@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-15T09:55:21.555043+00:00",
+  "last_updated": "2026-12-16T05:48:25.700573+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,24 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2026-142119",
+            "vendor": "ONLYOFFICE",
+            "product": "Workspace",
+            "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+            "date_added": "2026-12-15",
+            "due_date": "2026-12-18",
+            "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account."
+          },
+          {
+            "cve_id": "CVE-2026-123903",
+            "vendor": "Broadcom",
+            "product": "VMware vCenter Server",
+            "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+            "date_added": "2026-12-15",
+            "due_date": "2026-12-18",
+            "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information."
+          },
           {
             "cve_id": "CVE-2026-140097",
             "vendor": "Vite",
@@ -4490,28 +4508,10 @@
             "date_added": "2025-05-01",
             "due_date": "2025-05-22",
             "description": "Apache HTTP Server contains an improper escaping of output vulnerability in mod_rewrite that allows an attacker to map URLs to filesystem locations that are permitted to be served by the server but are not intentionally/directly reachable by any URL, resulting in code execution or source code disclosure."
-          },
-          {
-            "cve_id": "CVE-2023-44221",
-            "vendor": "SonicWall",
-            "product": "SMA100 Appliances",
-            "name": "SonicWall SMA100 Appliances OS Command Injection Vulnerability",
-            "date_added": "2025-05-01",
-            "due_date": "2025-05-22",
-            "description": "SonicWall SMA100 appliances contain an OS command injection vulnerability in the SSL-VPN management interface that allows a remote, authenticated attacker with administrative privilege to inject arbitrary commands as a 'nobody' user."
-          },
-          {
-            "cve_id": "CVE-2025-31324",
-            "vendor": "SAP",
-            "product": "NetWeaver",
-            "name": "SAP NetWeaver Unrestricted File Upload Vulnerability",
-            "date_added": "2025-04-29",
-            "due_date": "2025-05-20",
-            "description": "SAP NetWeaver Visual Composer Metadata Uploader contains an unrestricted file upload vulnerability that allows an unauthenticated agent to upload potentially malicious executable binaries."
           }
         ],
-        "total_count": 1826,
-        "last_fetch": "2026-12-15T09:55:21.715309+00:00"
+        "total_count": 1828,
+        "last_fetch": "2026-12-16T05:48:25.853905+00:00"
       }
     }
   ]
