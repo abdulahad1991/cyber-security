@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-16T16:57:53.496915+00:00",
+  "last_updated": "2026-12-16T23:54:54.420461+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,204 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2022-32793",
+            "vendor": "Apple",
+            "product": "Multiple Products",
+            "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory."
+          },
+          {
+            "cve_id": "CVE-2022-26771",
+            "vendor": "Apple",
+            "product": "Multiple Products",
+            "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator."
+          },
+          {
+            "cve_id": "CVE-2024-3157",
+            "vendor": "Google",
+            "product": "Chromium",
+            "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-30",
+            "description": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera."
+          },
+          {
+            "cve_id": "CVE-2026-120017",
+            "vendor": "SAP",
+            "product": "NetWeaver AS ABAP and ABAP Platform",
+            "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems."
+          },
+          {
+            "cve_id": "CVE-2025-29927",
+            "vendor": "Vercel",
+            "product": "Next.js",
+            "name": "Vercel Next.js Improper Authorization Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources."
+          },
+          {
+            "cve_id": "CVE-2026-86934",
+            "vendor": "Claris",
+            "product": "FileMaker Server",
+            "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface."
+          },
+          {
+            "cve_id": "CVE-2026-58072",
+            "vendor": "Veeam",
+            "product": "Service Provider Console",
+            "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution."
+          },
+          {
+            "cve_id": "CVE-2026-58073",
+            "vendor": "Veeam",
+            "product": "Service Provider Console",
+            "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials."
+          },
+          {
+            "cve_id": "CVE-2026-41225",
+            "vendor": "F5",
+            "product": "BIG-IP",
+            "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands."
+          },
+          {
+            "cve_id": "CVE-2025-54249",
+            "vendor": "Adobe",
+            "product": "Experience Manager",
+            "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-30",
+            "description": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access"
+          },
+          {
+            "cve_id": "CVE-2025-4576",
+            "vendor": "Liferay",
+            "product": "Portal and DXP",
+            "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser."
+          },
+          {
+            "cve_id": "CVE-2025-4123",
+            "vendor": "Grafana",
+            "product": "Grafana",
+            "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-30",
+            "description": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources."
+          },
+          {
+            "cve_id": "CVE-2025-4388",
+            "vendor": "Liferay",
+            "product": "Portal and DXP",
+            "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser."
+          },
+          {
+            "cve_id": "CVE-2025-46337",
+            "vendor": "ADOdb",
+            "product": "ADOdb",
+            "name": "ADOdb SQL Injection Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method."
+          },
+          {
+            "cve_id": "CVE-2024-38474",
+            "vendor": "Apache",
+            "product": "HTTP Server",
+            "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration."
+          },
+          {
+            "cve_id": "CVE-2024-25608",
+            "vendor": "Liferay",
+            "product": "Portal and DXP",
+            "name": "Liferay Portal and DXP Open Redirect Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-30",
+            "description": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL."
+          },
+          {
+            "cve_id": "CVE-2024-37152",
+            "vendor": "Argo Project",
+            "product": "Argo CD",
+            "name": "Argo Project Argo CD Improper Authentication Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting."
+          },
+          {
+            "cve_id": "CVE-2023-45648",
+            "vendor": "Apache",
+            "product": "Tomcat",
+            "name": "Apache Tomcat Improper Input Validation Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy."
+          },
+          {
+            "cve_id": "CVE-2022-0342",
+            "vendor": "Zyxel",
+            "product": "Multiple Firewalls",
+            "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device."
+          },
+          {
+            "cve_id": "CVE-2026-142383",
+            "vendor": "Fortinet",
+            "product": "FortiWeb",
+            "name": "Fortinet FortiWeb Path Traversal Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator."
+          },
+          {
+            "cve_id": "CVE-2026-131524",
+            "vendor": "Cisco",
+            "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+            "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device."
+          },
+          {
+            "cve_id": "CVE-2026-145705",
+            "vendor": "Microsoft",
+            "product": "Windows",
+            "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+            "date_added": "2026-12-16",
+            "due_date": "2026-12-19",
+            "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests."
+          },
           {
             "cve_id": "CVE-2026-142119",
             "vendor": "ONLYOFFICE",
@@ -4310,208 +4508,10 @@
             "date_added": "2025-05-22",
             "due_date": "2025-06-12",
             "description": "Samsung MagicINFO 9 Server contains a path traversal vulnerability that allows an attacker to write arbitrary file as system authority."
-          },
-          {
-            "cve_id": "CVE-2023-38950",
-            "vendor": "ZKTeco",
-            "product": "BioTime",
-            "name": "ZKTeco BioTime Path Traversal Vulnerability",
-            "date_added": "2025-05-19",
-            "due_date": "2025-06-09",
-            "description": "ZKTeco BioTime contains a path traversal vulnerability in the iclock API that allows an unauthenticated attacker to read arbitrary files via supplying a crafted payload."
-          },
-          {
-            "cve_id": "CVE-2024-27443",
-            "vendor": "Synacor",
-            "product": "Zimbra Collaboration Suite (ZCS)",
-            "name": "Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting (XSS) Vulnerability",
-            "date_added": "2025-05-19",
-            "due_date": "2025-06-09",
-            "description": "Zimbra Collaboration contains a cross-site scripting (XSS) vulnerability in the CalendarInvite feature of the Zimbra webmail classic user interface. An attacker can exploit this vulnerability via an email message containing a crafted calendar header, leading to the execution of arbitrary JavaScript code."
-          },
-          {
-            "cve_id": "CVE-2025-27920",
-            "vendor": "Srimax",
-            "product": "Output Messenger",
-            "name": "Srimax Output Messenger Directory Traversal Vulnerability",
-            "date_added": "2025-05-19",
-            "due_date": "2025-06-09",
-            "description": "Srimax Output Messenger contains a directory traversal vulnerability that allows an attacker to access sensitive files outside the intended directory, potentially leading to configuration leakage or arbitrary file access."
-          },
-          {
-            "cve_id": "CVE-2024-11182",
-            "vendor": "MDaemon",
-            "product": "Email Server",
-            "name": "MDaemon Email Server Cross-Site Scripting (XSS) Vulnerability",
-            "date_added": "2025-05-19",
-            "due_date": "2025-06-09",
-            "description": "MDaemon Email Server contains a cross-site scripting (XSS) vulnerability that allows a remote attacker to load arbitrary JavaScript code via an HTML e-mail message."
-          },
-          {
-            "cve_id": "CVE-2025-4428",
-            "vendor": "Ivanti",
-            "product": "Endpoint Manager Mobile (EPMM)",
-            "name": "Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability",
-            "date_added": "2025-05-19",
-            "due_date": "2025-06-09",
-            "description": "Ivanti Endpoint Manager Mobile (EPMM) contains a code injection vulnerability in the API component that allows an authenticated attacker to remotely execute arbitrary code via crafted API requests. This vulnerability results from an insecure implementation of the Hibernate Validator open-source library, as represented by CVE-2025-35036."
-          },
-          {
-            "cve_id": "CVE-2025-4427",
-            "vendor": "Ivanti",
-            "product": "Endpoint Manager Mobile (EPMM)",
-            "name": "Ivanti Endpoint Manager Mobile (EPMM) Authentication Bypass Vulnerability",
-            "date_added": "2025-05-19",
-            "due_date": "2025-06-09",
-            "description": "Ivanti Endpoint Manager Mobile (EPMM) contains an authentication bypass vulnerability in the API component that allows an attacker to access protected resources without proper credentials via crafted API requests. This vulnerability results from an insecure implementation of the Spring Framework open-source library."
-          },
-          {
-            "cve_id": "CVE-2025-42999",
-            "vendor": "SAP",
-            "product": "NetWeaver",
-            "name": "SAP NetWeaver Deserialization Vulnerability",
-            "date_added": "2025-05-15",
-            "due_date": "2025-06-05",
-            "description": "SAP NetWeaver Visual Composer Metadata Uploader contains a deserialization vulnerability that allows a privileged attacker to compromise the confidentiality, integrity, and availability of the host system by deserializing untrusted or malicious content."
-          },
-          {
-            "cve_id": "CVE-2024-12987",
-            "vendor": "DrayTek",
-            "product": "Vigor Routers",
-            "name": "DrayTek Vigor Routers OS Command Injection Vulnerability",
-            "date_added": "2025-05-15",
-            "due_date": "2025-06-05",
-            "description": "DrayTek Vigor2960, Vigor300B, and Vigor3900 routers contain an OS command injection vulnerability due to an unknown function of the file /cgi-bin/mainfunction.cgi/apmcfgupload of the component web management interface."
-          },
-          {
-            "cve_id": "CVE-2025-32756",
-            "vendor": "Fortinet",
-            "product": "Multiple Products",
-            "name": "Fortinet Multiple Products Stack-Based Buffer Overflow Vulnerability",
-            "date_added": "2025-05-14",
-            "due_date": "2025-06-04",
-            "description": "Fortinet FortiFone, FortiVoice, FortiNDR and FortiMail contain a stack-based overflow vulnerability that may allow a remote unauthenticated attacker to execute arbitrary code or commands via crafted HTTP requests."
-          },
-          {
-            "cve_id": "CVE-2025-32709",
-            "vendor": "Microsoft",
-            "product": "Windows",
-            "name": "Microsoft Windows Ancillary Function Driver for WinSock Use-After-Free Vulnerability",
-            "date_added": "2025-05-13",
-            "due_date": "2025-06-03",
-            "description": "Microsoft Windows Ancillary Function Driver for WinSock contains a use-after-free vulnerability that allows an authorized attacker to escalate privileges to administrator."
-          },
-          {
-            "cve_id": "CVE-2025-30397",
-            "vendor": "Microsoft",
-            "product": "Windows",
-            "name": "Microsoft Windows Scripting Engine Type Confusion Vulnerability",
-            "date_added": "2025-05-13",
-            "due_date": "2025-06-03",
-            "description": "Microsoft Windows Scripting Engine contains a type confusion vulnerability that allows an unauthorized attacker to execute code over a network via a specially crafted URL."
-          },
-          {
-            "cve_id": "CVE-2025-32706",
-            "vendor": "Microsoft",
-            "product": "Windows",
-            "name": "Microsoft Windows Common Log File System (CLFS) Driver Heap-Based Buffer Overflow Vulnerability",
-            "date_added": "2025-05-13",
-            "due_date": "2025-06-03",
-            "description": "Microsoft Windows Common Log File System (CLFS) Driver contains a heap-based buffer overflow vulnerability that allows an authorized attacker to elevate privileges locally."
-          },
-          {
-            "cve_id": "CVE-2025-32701",
-            "vendor": "Microsoft",
-            "product": "Windows",
-            "name": "Microsoft Windows Common Log File System (CLFS) Driver Use-After-Free Vulnerability",
-            "date_added": "2025-05-13",
-            "due_date": "2025-06-03",
-            "description": "Microsoft Windows Common Log File System (CLFS) Driver contains a use-after-free vulnerability that allows an authorized attacker to elevate privileges locally."
-          },
-          {
-            "cve_id": "CVE-2025-30400",
-            "vendor": "Microsoft",
-            "product": "Windows",
-            "name": "Microsoft Windows DWM Core Library Use-After-Free Vulnerability",
-            "date_added": "2025-05-13",
-            "due_date": "2025-06-03",
-            "description": "Microsoft Windows DWM Core Library contains a use-after-free vulnerability that allows an authorized attacker to elevate privileges locally."
-          },
-          {
-            "cve_id": "CVE-2025-47729",
-            "vendor": "TeleMessage",
-            "product": "TM SGNL",
-            "name": "TeleMessage TM SGNL Hidden Functionality Vulnerability",
-            "date_added": "2025-05-12",
-            "due_date": "2025-06-02",
-            "description": "TeleMessage TM SGNL contains a hidden functionality vulnerability in which the archiving backend holds cleartext copies of messages from TM SGNL application users."
-          },
-          {
-            "cve_id": "CVE-2024-11120",
-            "vendor": "GeoVision",
-            "product": "Multiple Devices",
-            "name": "GeoVision Devices OS Command Injection Vulnerability",
-            "date_added": "2025-05-07",
-            "due_date": "2025-05-28",
-            "description": "Multiple GeoVision devices contain an OS command injection vulnerability that allows a remote, unauthenticated attacker to inject and execute arbitrary system commands. The impacted products could be end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue product utilization."
-          },
-          {
-            "cve_id": "CVE-2024-6047",
-            "vendor": "GeoVision",
-            "product": "Multiple Devices",
-            "name": "GeoVision Devices OS Command Injection Vulnerability",
-            "date_added": "2025-05-07",
-            "due_date": "2025-05-28",
-            "description": "Multiple GeoVision devices contain an OS command injection vulnerability that allows a remote, unauthenticated attacker to inject and execute arbitrary system commands. The impacted products could be end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue product utilization."
-          },
-          {
-            "cve_id": "CVE-2025-27363",
-            "vendor": "FreeType",
-            "product": "FreeType",
-            "name": "FreeType Out-of-Bounds Write Vulnerability",
-            "date_added": "2025-05-06",
-            "due_date": "2025-05-27",
-            "description": "FreeType contains an out-of-bounds write vulnerability when attempting to parse font subglyph structures related to TrueType GX and variable font files that may allow for arbitrary code execution."
-          },
-          {
-            "cve_id": "CVE-2025-3248",
-            "vendor": "Langflow",
-            "product": "Langflow",
-            "name": "Langflow Missing Authentication Vulnerability",
-            "date_added": "2025-05-05",
-            "due_date": "2025-05-26",
-            "description": "Langflow contains a missing authentication vulnerability in the /api/v1/validate/code endpoint that allows a remote, unauthenticated attacker to execute arbitrary code via crafted HTTP requests."
-          },
-          {
-            "cve_id": "CVE-2025-34028",
-            "vendor": "Commvault",
-            "product": "Command Center",
-            "name": "Commvault Command Center Path Traversal Vulnerability",
-            "date_added": "2025-05-02",
-            "due_date": "2025-05-23",
-            "description": "Commvault Command Center contains a path traversal vulnerability that allows a remote, unauthenticated attacker to execute arbitrary code."
-          },
-          {
-            "cve_id": "CVE-2024-58136",
-            "vendor": "Yiiframework",
-            "product": "Yii",
-            "name": "Yiiframework Yii Improper Protection of Alternate Path Vulnerability",
-            "date_added": "2025-05-02",
-            "due_date": "2025-05-23",
-            "description": "Yii Framework contains an improper protection of alternate path vulnerability that may allow a remote attacker to execute arbitrary code. This vulnerability could affect other products that implement Yii, including—but not limited to—Craft CMS, as represented by CVE-2025-32432."
-          },
-          {
-            "cve_id": "CVE-2024-38475",
-            "vendor": "Apache",
-            "product": "HTTP Server",
-            "name": "Apache HTTP Server Improper Escaping of Output Vulnerability",
-            "date_added": "2025-05-01",
-            "due_date": "2025-05-22",
-            "description": "Apache HTTP Server contains an improper escaping of output vulnerability in mod_rewrite that allows an attacker to map URLs to filesystem locations that are permitted to be served by the server but are not intentionally/directly reachable by any URL, resulting in code execution or source code disclosure."
           }
         ],
-        "total_count": 1828,
-        "last_fetch": "2026-12-16T16:57:53.657429+00:00"
+        "total_count": 1850,
+        "last_fetch": "2026-12-16T23:54:54.765945+00:00"
       }
     }
   ]
