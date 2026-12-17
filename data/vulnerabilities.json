@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-17T12:44:53.203324+00:00",
+  "last_updated": "2026-12-17T21:55:58.049822+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,33 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2026-151754",
+            "vendor": "Barracuda Networks",
+            "product": "Email Security Gateway (ESG)",
+            "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+            "date_added": "2026-12-17",
+            "due_date": "2026-12-20",
+            "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance."
+          },
+          {
+            "cve_id": "CVE-2026-154269",
+            "vendor": "Drupal",
+            "product": "Core",
+            "name": "Drupal Core Missing Authorization Vulnerability",
+            "date_added": "2026-12-17",
+            "due_date": "2026-12-20",
+            "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted."
+          },
+          {
+            "cve_id": "CVE-2026-133146",
+            "vendor": "Ping Identity",
+            "product": "PingAM",
+            "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+            "date_added": "2026-12-17",
+            "due_date": "2026-12-20",
+            "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps."
+          },
           {
             "cve_id": "CVE-2022-32793",
             "vendor": "Apple",
@@ -4481,37 +4508,10 @@
             "date_added": "2025-06-02",
             "due_date": "2025-06-23",
             "description": "Craft CMS contains an external control of assumed-immutable web parameter vulnerability. This vulnerability could allow an unauthenticated client to introduce arbitrary values, such as PHP code, to a known local file location on the server. This vulnerability could be chained with CVE-2024-58136 as represented by CVE-2025-32432."
-          },
-          {
-            "cve_id": "CVE-2024-56145",
-            "vendor": "Craft CMS",
-            "product": "Craft CMS",
-            "name": "Craft CMS Code Injection Vulnerability",
-            "date_added": "2025-06-02",
-            "due_date": "2025-06-23",
-            "description": "Craft CMS contains a code injection vulnerability. Users with affected versions are vulnerable to remote code execution if their php.ini configuration has `register_argc_argv` enabled."
-          },
-          {
-            "cve_id": "CVE-2023-39780",
-            "vendor": "ASUS",
-            "product": "RT-AX55 Routers",
-            "name": "ASUS RT-AX55 Routers OS Command Injection Vulnerability",
-            "date_added": "2025-06-02",
-            "due_date": "2025-06-23",
-            "description": "ASUS RT-AX55 devices contain an OS command injection vulnerability that could allow a remote, authenticated attacker to execute arbitrary commands. As represented by CVE-2023-41346."
-          },
-          {
-            "cve_id": "CVE-2025-4632",
-            "vendor": "Samsung",
-            "product": "MagicINFO 9 Server",
-            "name": "Samsung MagicINFO 9 Server Path Traversal Vulnerability",
-            "date_added": "2025-05-22",
-            "due_date": "2025-06-12",
-            "description": "Samsung MagicINFO 9 Server contains a path traversal vulnerability that allows an attacker to write arbitrary file as system authority."
           }
         ],
-        "total_count": 1850,
-        "last_fetch": "2026-12-17T12:44:53.282434+00:00"
+        "total_count": 1853,
+        "last_fetch": "2026-12-17T21:55:58.186522+00:00"
       }
     }
   ]
