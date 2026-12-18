@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-18T12:23:11.796576+00:00",
+  "last_updated": "2026-12-18T21:47:33.907832+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,96 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2026-152070",
+            "vendor": "Acronis",
+            "product": "Acronis Backup",
+            "name": "Acronis Backup Improper Authorization Vulnerability",
+            "date_added": "2026-12-18",
+            "due_date": "2027-01-01",
+            "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation."
+          },
+          {
+            "cve_id": "CVE-2026-152079",
+            "vendor": "Acronis",
+            "product": "Acronis Backup",
+            "name": "Acronis Backup OS Command Injection Vulnerability",
+            "date_added": "2026-12-18",
+            "due_date": "2027-01-01",
+            "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation."
+          },
+          {
+            "cve_id": "CVE-2026-146888",
+            "vendor": "Mitel",
+            "product": "MiCollab",
+            "name": "Mitel MiCollab OS Command Injection Vulnerability",
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input."
+          },
+          {
+            "cve_id": "CVE-2026-146879",
+            "vendor": "Mitel",
+            "product": "MiCollab",
+            "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata."
+          },
+          {
+            "cve_id": "CVE-2026-146868",
+            "vendor": "Mitel",
+            "product": "MiCollab and MiVoice",
+            "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services."
+          },
+          {
+            "cve_id": "CVE-2026-146859",
+            "vendor": "Mitel",
+            "product": "MiCollab",
+            "name": "Mitel MiCollab OS Command Injection Vulnerability",
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system."
+          },
+          {
+            "cve_id": "CVE-2026-146857",
+            "vendor": "Mitel",
+            "product": "MiCollab",
+            "name": "Mitel MiCollab SQL Injection Vulnerability",
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system."
+          },
+          {
+            "cve_id": "CVE-2026-155117",
+            "vendor": "Mitel",
+            "product": "MiCollab",
+            "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "description": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files."
+          },
+          {
+            "cve_id": "CVE-2026-155111",
+            "vendor": "Mitel",
+            "product": "MiCollab",
+            "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "description": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services."
+          },
+          {
+            "cve_id": "CVE-2026-155112",
+            "vendor": "Mitel",
+            "product": "MiCollab",
+            "name": "Mitel MiCollab OS Command Injection Vulnerability",
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system."
+          },
           {
             "cve_id": "CVE-2026-151754",
             "vendor": "Barracuda Networks",
@@ -368,24 +458,6 @@
             "date_added": "2026-12-04",
             "due_date": "2026-12-07",
             "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations."
-          },
-          {
-            "cve_id": "CVE-2026-80325",
-            "vendor": "Ping Identity",
-            "product": "PingIDM",
-            "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-            "date_added": "2026-12-04",
-            "due_date": "2026-12-07",
-            "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application."
-          },
-          {
-            "cve_id": "CVE-2026-80326",
-            "vendor": "Ping Identity",
-            "product": "PingIDM",
-            "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-            "date_added": "2026-12-04",
-            "due_date": "2026-12-07",
-            "description": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application."
           },
           {
             "cve_id": "CVE-2026-87887",
@@ -4436,82 +4508,10 @@
             "date_added": "2025-06-09",
             "due_date": "2025-06-30",
             "description": "RoundCube Webmail contains a cross-site scripting vulnerability. This vulnerability could allow a remote attacker to steal and send emails of a victim via a crafted e-mail message that abuses a Desanitization issue in message_body() in program/actions/mail/show.php."
-          },
-          {
-            "cve_id": "CVE-2025-32433",
-            "vendor": "Erlang",
-            "product": "Erlang/OTP",
-            "name": "Erlang Erlang/OTP SSH Server Missing Authentication for Critical Function Vulnerability",
-            "date_added": "2025-06-09",
-            "due_date": "2025-06-30",
-            "description": "Erlang Erlang/OTP SSH server contains a missing authentication for critical function vulnerability. This could allow an attacker to execute arbitrary commands without valid credentials, potentially leading to unauthenticated remote code execution (RCE). By exploiting a flaw in how SSH protocol messages are handled, a malicious actor could gain unauthorized access to affected systems. This vulnerability could affect various products that implement Erlang/OTP SSH server, including—but not limited to—Cisco, NetApp, and SUSE."
-          },
-          {
-            "cve_id": "CVE-2025-5419",
-            "vendor": "Google",
-            "product": "Chromium V8",
-            "name": "Google Chromium V8 Out-of-Bounds Read and Write Vulnerability",
-            "date_added": "2025-06-05",
-            "due_date": "2025-06-26",
-            "description": "Google Chromium V8 contains an out-of-bounds read and write vulnerability that could allow a remote attacker to potentially exploit heap corruption via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera."
-          },
-          {
-            "cve_id": "CVE-2025-21479",
-            "vendor": "Qualcomm",
-            "product": "Multiple Chipsets",
-            "name": "Qualcomm Multiple Chipsets Incorrect Authorization Vulnerability",
-            "date_added": "2025-06-03",
-            "due_date": "2025-06-24",
-            "description": "Multiple Qualcomm chipsets contain an incorrect authorization vulnerability. This vulnerability allows for memory corruption due to unauthorized command execution in GPU micronode while executing specific sequence of commands."
-          },
-          {
-            "cve_id": "CVE-2025-21480",
-            "vendor": "Qualcomm",
-            "product": "Multiple Chipsets",
-            "name": "Qualcomm Multiple Chipsets Incorrect Authorization Vulnerability",
-            "date_added": "2025-06-03",
-            "due_date": "2025-06-24",
-            "description": "Multiple Qualcomm chipsets contain an incorrect authorization vulnerability. This vulnerability allows for memory corruption due to unauthorized command execution in GPU micronode while executing specific sequence of commands."
-          },
-          {
-            "cve_id": "CVE-2025-27038",
-            "vendor": "Qualcomm",
-            "product": "Multiple Chipsets",
-            "name": "Qualcomm Multiple Chipsets Use-After-Free Vulnerability",
-            "date_added": "2025-06-03",
-            "due_date": "2025-06-24",
-            "description": "Multiple Qualcomm chipsets contain a use-after-free vulnerability. This vulnerability allows for memory corruption while rendering graphics using Adreno GPU drivers in Chrome."
-          },
-          {
-            "cve_id": "CVE-2021-32030",
-            "vendor": "ASUS",
-            "product": "Routers",
-            "name": "ASUS Routers Improper Authentication Vulnerability",
-            "date_added": "2025-06-02",
-            "due_date": "2025-06-23",
-            "description": "ASUS Lyra Mini and ASUS GT-AC2900 devices contain an improper authentication vulnerability that allows an attacker to gain unauthorized access to the administrative interface. The impacted products could be end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue product utilization."
-          },
-          {
-            "cve_id": "CVE-2025-3935",
-            "vendor": "ConnectWise",
-            "product": "ScreenConnect",
-            "name": "ConnectWise ScreenConnect Improper Authentication Vulnerability",
-            "date_added": "2025-06-02",
-            "due_date": "2025-06-23",
-            "description": "ConnectWise ScreenConnect contains an improper authentication vulnerability. This vulnerability could allow a ViewState code injection attack, which could allow remote code execution if machine keys are compromised."
-          },
-          {
-            "cve_id": "CVE-2025-35939",
-            "vendor": "Craft CMS",
-            "product": "Craft CMS",
-            "name": "Craft CMS External Control of Assumed-Immutable Web Parameter Vulnerability",
-            "date_added": "2025-06-02",
-            "due_date": "2025-06-23",
-            "description": "Craft CMS contains an external control of assumed-immutable web parameter vulnerability. This vulnerability could allow an unauthenticated client to introduce arbitrary values, such as PHP code, to a known local file location on the server. This vulnerability could be chained with CVE-2024-58136 as represented by CVE-2025-32432."
           }
         ],
-        "total_count": 1853,
-        "last_fetch": "2026-12-18T12:23:11.888207+00:00"
+        "total_count": 1861,
+        "last_fetch": "2026-12-18T21:47:34.101729+00:00"
       }
     }
   ]
