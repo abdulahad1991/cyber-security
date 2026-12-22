@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-22T13:47:18.933739+00:00",
+  "last_updated": "2026-12-22T22:53:52.793954+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -10,13 +10,31 @@
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
           {
+            "cve_id": "CVE-2026-138442",
+            "vendor": "ServiceNow",
+            "product": "ServiceNow AI Platform",
+            "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+            "date_added": "2026-12-22",
+            "due_date": "2026-12-25",
+            "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance."
+          },
+          {
+            "cve_id": "CVE-2026-145459",
+            "vendor": "Apple",
+            "product": "iOS and iPadOS",
+            "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+            "date_added": "2026-12-22",
+            "due_date": "2026-12-25",
+            "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution."
+          },
+          {
             "cve_id": "CVE-2026-152070",
             "vendor": "Acronis",
             "product": "Acronis Backup",
             "name": "Acronis Backup Improper Authorization Vulnerability",
             "date_added": "2026-12-18",
             "due_date": "2027-01-01",
-            "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation."
+            "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation."
           },
           {
             "cve_id": "CVE-2026-152079",
@@ -1528,7 +1546,7 @@
             "name": "Kludex Starlette HTTP Request/Response Smuggling Vulnerability",
             "date_added": "2026-09-02",
             "due_date": "2026-09-16",
-            "description": "Kludex Starlette contains a HTTP request/response smuggling vulnerability that could allow attackers to inject paths into the host part, prepending the actual path leading to issues such as authentication bypass when the authentication depends on the reconstructed URL’s path. This vulnerability could be chaned with CVE-2026-42271."
+            "description": "Kludex Starlette contains a HTTP request/response smuggling vulnerability that could allow attackers to inject paths into the host part, prepending the actual path leading to issues such as authentication bypass when the authentication depends on the reconstructed URL’s path. This vulnerability could be chained with CVE-2026-42271."
           },
           {
             "cve_id": "CVE-2026-49869",
@@ -2568,7 +2586,7 @@
           {
             "cve_id": "CVE-2026-20122",
             "vendor": "Cisco",
-            "product": "Catalyst SD-WAN Manger",
+            "product": "Catalyst SD-WAN Manager",
             "name": "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability",
             "date_added": "2026-04-20",
             "due_date": "2026-04-23",
@@ -3721,7 +3739,7 @@
             "cve_id": "CVE-2025-54236",
             "vendor": "Adobe",
             "product": "Commerce and Magento",
-            "name": "Adobe Commerce and Magento Improper Input Validation Vulnerability",
+            "name": "Adobe Commerce and Magento Improper Input Validation Vulnerability",
             "date_added": "2025-10-24",
             "due_date": "2025-11-14",
             "description": "Adobe Commerce and Magento Open Source contain an improper input validation vulnerability that could allow an attacker to take over customer accounts through the Commerce REST API."
@@ -4170,20 +4188,20 @@
           {
             "cve_id": "CVE-2025-8876",
             "vendor": "N-able",
-            "product": "N-Central",
-            "name": "N-able N-Central Command Injection Vulnerability",
+            "product": "N-central",
+            "name": "N-able N-central Command Injection Vulnerability",
             "date_added": "2025-08-13",
             "due_date": "2025-08-20",
-            "description": "N-able N-Central contains a command injection vulnerability via improper sanitization of user input."
+            "description": "N-able N-central contains a command injection vulnerability via improper sanitization of user input."
           },
           {
             "cve_id": "CVE-2025-8875",
             "vendor": "N-able",
-            "product": "N-Central",
-            "name": "N-able N-Central Insecure Deserialization Vulnerability",
+            "product": "N-central",
+            "name": "N-able N-central Insecure Deserialization Vulnerability",
             "date_added": "2025-08-13",
             "due_date": "2025-08-20",
-            "description": "N-able N-Central contains an insecure deserialization vulnerability that could lead to command execution."
+            "description": "N-able N-central contains an insecure deserialization vulnerability that could lead to command execution."
           },
           {
             "cve_id": "CVE-2025-8088",
@@ -4490,28 +4508,10 @@
             "date_added": "2025-06-10",
             "due_date": "2025-07-01",
             "description": "Microsoft Windows contains an external control of file name or path vulnerability that could allow an attacker to execute code from a remote WebDAV location specified by the WorkingDirectory attribute of Internet Shortcut files."
-          },
-          {
-            "cve_id": "CVE-2025-24016",
-            "vendor": "Wazuh",
-            "product": "Wazuh Server",
-            "name": "Wazuh Server Deserialization of Untrusted Data Vulnerability",
-            "date_added": "2025-06-10",
-            "due_date": "2025-07-01",
-            "description": "Wazuh contains a deserialization of untrusted data vulnerability that allows for remote code execution on Wazuh servers."
-          },
-          {
-            "cve_id": "CVE-2024-42009",
-            "vendor": "Roundcube",
-            "product": "Webmail",
-            "name": "RoundCube Webmail Cross-Site Scripting Vulnerability",
-            "date_added": "2025-06-09",
-            "due_date": "2025-06-30",
-            "description": "RoundCube Webmail contains a cross-site scripting vulnerability. This vulnerability could allow a remote attacker to steal and send emails of a victim via a crafted e-mail message that abuses a Desanitization issue in message_body() in program/actions/mail/show.php."
           }
         ],
-        "total_count": 1861,
-        "last_fetch": "2026-12-22T13:47:19.034084+00:00"
+        "total_count": 1863,
+        "last_fetch": "2026-12-22T22:53:52.950769+00:00"
       }
     }
   ]
