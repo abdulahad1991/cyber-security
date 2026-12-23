@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-23T13:29:14.863599+00:00",
+  "last_updated": "2026-12-23T22:45:10.976950+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,42 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2026-156442",
+            "vendor": "Quantum",
+            "product": "CatDV",
+            "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+            "date_added": "2026-12-23",
+            "due_date": "2026-12-26",
+            "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network."
+          },
+          {
+            "cve_id": "CVE-2026-156441",
+            "vendor": "Quantum",
+            "product": "CatDV",
+            "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+            "date_added": "2026-12-23",
+            "due_date": "2026-12-26",
+            "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application."
+          },
+          {
+            "cve_id": "CVE-2026-125615",
+            "vendor": "Six Apart",
+            "product": "Movable Type",
+            "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+            "date_added": "2026-12-23",
+            "due_date": "2026-12-26",
+            "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request."
+          },
+          {
+            "cve_id": "CVE-2026-144980",
+            "vendor": "Six Apart",
+            "product": "Movable Type",
+            "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+            "date_added": "2026-12-23",
+            "due_date": "2026-12-26",
+            "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints."
+          },
           {
             "cve_id": "CVE-2026-138442",
             "vendor": "ServiceNow",
@@ -4472,46 +4508,10 @@
             "date_added": "2025-06-25",
             "due_date": "2025-07-16",
             "description": "AMI MegaRAC SPx contains an authentication bypass by spoofing vulnerability in the Redfish Host Interface. A successful exploitation of this vulnerability may lead to a loss of confidentiality, integrity, and/or availability."
-          },
-          {
-            "cve_id": "CVE-2023-0386",
-            "vendor": "Linux",
-            "product": "Kernel",
-            "name": "Linux Kernel Improper Ownership Management Vulnerability",
-            "date_added": "2025-06-17",
-            "due_date": "2025-07-08",
-            "description": "Linux Kernel contains an improper ownership management vulnerability, where unauthorized access to the execution of the setuid file with capabilities was found in the Linux kernel’s OverlayFS subsystem in how a user copies a capable file from a nosuid mount into another mount. This uid mapping bug allows a local user to escalate their privileges on the system."
-          },
-          {
-            "cve_id": "CVE-2023-33538",
-            "vendor": "TP-Link",
-            "product": "Multiple Routers",
-            "name": "TP-Link Multiple Routers Command Injection Vulnerability",
-            "date_added": "2025-06-16",
-            "due_date": "2025-07-07",
-            "description": "TP-Link TL-WR940N V2/V4, TL-WR841N V8/V10, and TL-WR740N V1/V2 contain a command injection vulnerability via the component /userRpm/WlanNetworkRpm. The impacted products could be end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue product utilization."
-          },
-          {
-            "cve_id": "CVE-2025-43200",
-            "vendor": "Apple",
-            "product": "Multiple Products",
-            "name": "Apple Multiple Products Unspecified Vulnerability",
-            "date_added": "2025-06-16",
-            "due_date": "2025-07-07",
-            "description": "Apple iOS, iPadOS, macOS, watchOS, and visionOS, contain an unspecified vulnerability when processing a maliciously crafted photo or video shared via an iCloud Link."
-          },
-          {
-            "cve_id": "CVE-2025-33053",
-            "vendor": "Microsoft",
-            "product": "Windows",
-            "name": "Microsoft Windows External Control of File Name or Path Vulnerability",
-            "date_added": "2025-06-10",
-            "due_date": "2025-07-01",
-            "description": "Microsoft Windows contains an external control of file name or path vulnerability that could allow an attacker to execute code from a remote WebDAV location specified by the WorkingDirectory attribute of Internet Shortcut files."
           }
         ],
-        "total_count": 1863,
-        "last_fetch": "2026-12-23T13:29:15.093444+00:00"
+        "total_count": 1867,
+        "last_fetch": "2026-12-23T22:45:11.237027+00:00"
       }
     }
   ]
