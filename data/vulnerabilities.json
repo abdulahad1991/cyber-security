@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-28T16:05:28.151052+00:00",
+  "last_updated": "2026-12-29T01:40:53.292945+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,33 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2026-152654",
+            "vendor": "SonicWall",
+            "product": "SMA1000 Appliances",
+            "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+            "date_added": "2026-12-28",
+            "due_date": "2026-12-31",
+            "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system."
+          },
+          {
+            "cve_id": "CVE-2026-139968",
+            "vendor": "Six Apart",
+            "product": "Movable Type",
+            "name": "Six Apart Movable Type Code Injection Vulnerability",
+            "date_added": "2026-12-28",
+            "due_date": "2026-12-31",
+            "description": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code."
+          },
+          {
+            "cve_id": "CVE-2026-155261",
+            "vendor": "Rocket Software",
+            "product": "Rocket Terminal Emulator",
+            "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+            "date_added": "2026-12-28",
+            "due_date": "2026-12-31",
+            "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts."
+          },
           {
             "cve_id": "CVE-2026-156442",
             "vendor": "Quantum",
@@ -4481,37 +4508,10 @@
             "date_added": "2025-06-30",
             "due_date": "2025-07-21",
             "description": "Citrix NetScaler ADC and Gateway contain a buffer overflow vulnerability leading to unintended control flow and Denial of Service. NetScaler must be configured as Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) OR AAA virtual server."
-          },
-          {
-            "cve_id": "CVE-2019-6693",
-            "vendor": "Fortinet",
-            "product": "FortiOS",
-            "name": "Fortinet FortiOS Use of Hard-Coded Credentials Vulnerability",
-            "date_added": "2025-06-25",
-            "due_date": "2025-07-16",
-            "description": "Fortinet FortiOS contains a use of hard-coded credentials vulnerability that could allow an attacker to cipher sensitive data in FortiOS configuration backup file via knowledge of the hard-coded key."
-          },
-          {
-            "cve_id": "CVE-2024-0769",
-            "vendor": "D-Link",
-            "product": "DIR-859 Router",
-            "name": "D-Link DIR-859 Router Path Traversal Vulnerability",
-            "date_added": "2025-06-25",
-            "due_date": "2025-07-16",
-            "description": "D-Link DIR-859 routers contain a path traversal vulnerability in the file /hedwig.cgi of the component HTTP POST Request Handler. Manipulation of the argument service with the input ../../../../htdocs/webinc/getcfg/DHCPS6.BRIDGE-1.xml allows for the leakage of session data potentially enabling privilege escalation and unauthorized control of the device. This vulnerability affects legacy D-Link products. All associated hardware revisions have reached their end-of-life (EOL) or end-of-service (EOS) life cycle and should be retired and replaced per vendor instructions."
-          },
-          {
-            "cve_id": "CVE-2024-54085",
-            "vendor": "AMI",
-            "product": "MegaRAC SPx",
-            "name": "AMI MegaRAC SPx Authentication Bypass by Spoofing Vulnerability",
-            "date_added": "2025-06-25",
-            "due_date": "2025-07-16",
-            "description": "AMI MegaRAC SPx contains an authentication bypass by spoofing vulnerability in the Redfish Host Interface. A successful exploitation of this vulnerability may lead to a loss of confidentiality, integrity, and/or availability."
           }
         ],
-        "total_count": 1867,
-        "last_fetch": "2026-12-28T16:05:28.344684+00:00"
+        "total_count": 1870,
+        "last_fetch": "2026-12-29T01:40:53.508317+00:00"
       }
     }
   ]
