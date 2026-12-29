@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-29T14:49:54.874561+00:00",
+  "last_updated": "2026-12-29T23:20:43.792142+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,42 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2026-161211",
+            "vendor": "Validator",
+            "product": "Nu.Validator",
+            "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+            "date_added": "2026-12-29",
+            "due_date": "2027-01-01",
+            "description": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service."
+          },
+          {
+            "cve_id": "CVE-2026-52728",
+            "vendor": "pluginsGLPI",
+            "product": "GenericObject",
+            "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+            "date_added": "2026-12-29",
+            "due_date": "2027-01-01",
+            "description": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution."
+          },
+          {
+            "cve_id": "CVE-2020-15175",
+            "vendor": "GLPI Project / Teclib",
+            "product": "GLPI",
+            "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+            "date_added": "2026-12-29",
+            "due_date": "2027-01-01",
+            "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials."
+          },
+          {
+            "cve_id": "CVE-2026-149358",
+            "vendor": "CAREL",
+            "product": "boss Supervisors",
+            "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+            "date_added": "2026-12-29",
+            "due_date": "2027-01-01",
+            "description": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision."
+          },
           {
             "cve_id": "CVE-2026-152654",
             "vendor": "SonicWall",
@@ -4472,46 +4508,10 @@
             "date_added": "2025-07-07",
             "due_date": "2025-07-28",
             "description": "Multi-Router Looking Glass (MRLG) contains a buffer overflow vulnerability that could allow remote attackers to cause an arbitrary memory write and memory corruption."
-          },
-          {
-            "cve_id": "CVE-2025-6554",
-            "vendor": "Google",
-            "product": "Chromium V8",
-            "name": "Google Chromium V8 Type Confusion Vulnerability",
-            "date_added": "2025-07-02",
-            "due_date": "2025-07-23",
-            "description": "Google Chromium V8 contains a type confusion vulnerability that could allow a remote attacker to perform arbitrary read/write via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera."
-          },
-          {
-            "cve_id": "CVE-2025-48928",
-            "vendor": "TeleMessage",
-            "product": "TM SGNL",
-            "name": "TeleMessage TM SGNL Exposure of Core Dump File to an Unauthorized Control Sphere Vulnerability",
-            "date_added": "2025-07-01",
-            "due_date": "2025-07-22",
-            "description": "TeleMessage TM SGNL contains an exposure of core dump file to an unauthorized control sphere Vulnerability. This vulnerability is based on a JSP application in which the heap content is roughly equivalent to a \"core dump\" in which a password previously sent over HTTP would be included in this dump."
-          },
-          {
-            "cve_id": "CVE-2025-48927",
-            "vendor": "TeleMessage",
-            "product": "TM SGNL",
-            "name": "TeleMessage TM SGNL Initialization of a Resource with an Insecure Default Vulnerability",
-            "date_added": "2025-07-01",
-            "due_date": "2025-07-22",
-            "description": "TeleMessage TM SGNL contains an initialization of a resource with an insecure default vulnerability. This vulnerability relies on how the Spring Boot Actuator is configured with an exposed heap dump endpoint at a /heapdump URI."
-          },
-          {
-            "cve_id": "CVE-2025-6543",
-            "vendor": "Citrix",
-            "product": "NetScaler ADC and Gateway",
-            "name": "Citrix NetScaler ADC and Gateway Buffer Overflow Vulnerability",
-            "date_added": "2025-06-30",
-            "due_date": "2025-07-21",
-            "description": "Citrix NetScaler ADC and Gateway contain a buffer overflow vulnerability leading to unintended control flow and Denial of Service. NetScaler must be configured as Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) OR AAA virtual server."
           }
         ],
-        "total_count": 1870,
-        "last_fetch": "2026-12-29T14:49:55.112587+00:00"
+        "total_count": 1874,
+        "last_fetch": "2026-12-29T23:20:43.900861+00:00"
       }
     }
   ]
