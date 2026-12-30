@@ -1,6 +1,6 @@
 {
   "category": "vulnerabilities",
-  "last_updated": "2026-12-30T13:57:38.623284+00:00",
+  "last_updated": "2026-12-30T23:27:36.509776+00:00",
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -9,6 +9,78 @@
       "data": {
         "description": "CISA catalog of vulnerabilities actively exploited in the wild",
         "entries": [
+          {
+            "cve_id": "CVE-2026-107105",
+            "vendor": "Trellix",
+            "product": "Trellix HX Console",
+            "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+            "date_added": "2026-12-30",
+            "due_date": "2027-01-02",
+            "description": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403."
+          },
+          {
+            "cve_id": "CVE-2026-149566",
+            "vendor": "Broadcom",
+            "product": "VMware vCenter",
+            "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+            "date_added": "2026-12-30",
+            "due_date": "2027-01-02",
+            "description": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter."
+          },
+          {
+            "cve_id": "CVE-2026-13403",
+            "vendor": "Trellix",
+            "product": "Trellix HX Console",
+            "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+            "date_added": "2026-12-30",
+            "due_date": "2027-01-02",
+            "description": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105."
+          },
+          {
+            "cve_id": "CVE-2026-107101",
+            "vendor": "Trellix",
+            "product": "Trellix HX Console",
+            "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+            "date_added": "2026-12-30",
+            "due_date": "2027-01-02",
+            "description": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403."
+          },
+          {
+            "cve_id": "CVE-2026-94182",
+            "vendor": "PaperCut",
+            "product": "PaperCut NG/MF",
+            "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+            "date_added": "2026-12-30",
+            "due_date": "2027-01-02",
+            "description": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality."
+          },
+          {
+            "cve_id": "CVE-2026-160616",
+            "vendor": "PaperCut",
+            "product": "PaperCut NG/MF",
+            "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+            "date_added": "2026-12-30",
+            "due_date": "2027-01-13",
+            "description": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings."
+          },
+          {
+            "cve_id": "CVE-2026-160618",
+            "vendor": "PaperCut",
+            "product": "NG/MF",
+            "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+            "date_added": "2026-12-30",
+            "due_date": "2027-01-13",
+            "description": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account."
+          },
+          {
+            "cve_id": "CVE-2026-160619",
+            "vendor": "PaperCut",
+            "product": "MF",
+            "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+            "date_added": "2026-12-30",
+            "due_date": "2027-01-02",
+            "description": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges."
+          },
           {
             "cve_id": "CVE-2026-161211",
             "vendor": "Validator",
@@ -4436,82 +4508,10 @@
             "date_added": "2025-07-22",
             "due_date": "2025-07-23",
             "description": "Microsoft SharePoint contains an improper authentication vulnerability that allows an authorized attacker to perform spoofing over a network. Successfully exploitation could allow an attacker to view sensitive information and make some changes to disclosed information. This vulnerability could be chained with CVE-2025-49704. CVE-2025-53771 is a patch bypass for CVE-2025-49706, and the updates for CVE-2025-53771 include more robust protection than those for CVE-2025-49706."
-          },
-          {
-            "cve_id": "CVE-2025-53770",
-            "vendor": "Microsoft",
-            "product": "SharePoint",
-            "name": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
-            "date_added": "2025-07-20",
-            "due_date": "2025-07-21",
-            "description": "Microsoft SharePoint Server on-premises contains a deserialization of untrusted data vulnerability that could allow an unauthorized attacker to execute code over a network. This vulnerability could be chained with CVE-2025-53771. CVE-2025-53770 is a patch bypass for CVE-2025-49704, and the updates for CVE-2025-53770 include more robust protection than those for CVE-2025-49704."
-          },
-          {
-            "cve_id": "CVE-2025-25257",
-            "vendor": "Fortinet",
-            "product": "FortiWeb",
-            "name": "Fortinet FortiWeb SQL Injection Vulnerability",
-            "date_added": "2025-07-18",
-            "due_date": "2025-08-08",
-            "description": "Fortinet FortiWeb contains a SQL injection vulnerability that may allow an unauthenticated attacker to execute unauthorized SQL code or commands via crafted HTTP or HTTPs requests."
-          },
-          {
-            "cve_id": "CVE-2025-47812",
-            "vendor": "Wing FTP Server",
-            "product": "Wing FTP Server",
-            "name": "Wing FTP Server Improper Neutralization of Null Byte or NUL Character Vulnerability",
-            "date_added": "2025-07-14",
-            "due_date": "2025-08-04",
-            "description": "Wing FTP Server contains an improper neutralization of null byte or NUL character vulnerability that can allow injection of arbitrary Lua code into user session files. This can be used to execute arbitrary system commands with the privileges of the FTP service (root or SYSTEM by default)."
-          },
-          {
-            "cve_id": "CVE-2025-5777",
-            "vendor": "Citrix",
-            "product": "NetScaler ADC and Gateway",
-            "name": "Citrix NetScaler ADC and Gateway Out-of-Bounds Read Vulnerability",
-            "date_added": "2025-07-10",
-            "due_date": "2025-07-11",
-            "description": "Citrix NetScaler ADC and Gateway contain an out-of-bounds read vulnerability due to insufficient input validation. This vulnerability can lead to memory overread when the NetScaler is configured as a Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) OR AAA virtual server."
-          },
-          {
-            "cve_id": "CVE-2019-9621",
-            "vendor": "Synacor",
-            "product": "Zimbra Collaboration Suite (ZCS)",
-            "name": "Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery (SSRF) Vulnerability",
-            "date_added": "2025-07-07",
-            "due_date": "2025-07-28",
-            "description": "Synacor Zimbra Collaboration Suite (ZCS) contains a server-side request forgery (SSRF) vulnerability via the ProxyServlet component."
-          },
-          {
-            "cve_id": "CVE-2019-5418",
-            "vendor": "Rails",
-            "product": "Ruby on Rails",
-            "name": "Rails Ruby on Rails Path Traversal Vulnerability",
-            "date_added": "2025-07-07",
-            "due_date": "2025-07-28",
-            "description": "Rails Ruby on Rails contains a path traversal vulnerability in Action View. Specially crafted accept headers in combination with calls to `render file:` can cause arbitrary files on the target server to be rendered, disclosing the file contents."
-          },
-          {
-            "cve_id": "CVE-2016-10033",
-            "vendor": "PHP",
-            "product": "PHPMailer",
-            "name": "PHPMailer Command Injection Vulnerability",
-            "date_added": "2025-07-07",
-            "due_date": "2025-07-28",
-            "description": "PHPMailer contains a command injection vulnerability because it fails to sanitize user-supplied input. Specifically, this issue affects the 'mail()' function of 'class.phpmailer.php' script. An attacker can exploit this issue to execute arbitrary code within the context of the application. Failed exploit attempts will result in a denial-of-service condition."
-          },
-          {
-            "cve_id": "CVE-2014-3931",
-            "vendor": "Looking Glass",
-            "product": "Multi-Router Looking Glass (MRLG)",
-            "name": "Multi-Router Looking Glass (MRLG) Buffer Overflow Vulnerability",
-            "date_added": "2025-07-07",
-            "due_date": "2025-07-28",
-            "description": "Multi-Router Looking Glass (MRLG) contains a buffer overflow vulnerability that could allow remote attackers to cause an arbitrary memory write and memory corruption."
           }
         ],
-        "total_count": 1874,
-        "last_fetch": "2026-12-30T13:57:38.753738+00:00"
+        "total_count": 1882,
+        "last_fetch": "2026-12-30T23:27:36.605650+00:00"
       }
     }
   ]
